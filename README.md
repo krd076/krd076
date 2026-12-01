@@ -1,20 +1,42 @@
-# Hi 👋, I'm Gevara 
+# Gevara
 
-### 
-- 📫 How to reach me **gevara2477@gmail.com**
+Cybersecurity enthusiast focused on network security, vulnerability research, and open-source intelligence. Currently building practical skills in web security fundamentals and secure development.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/krd076" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="krd076" height="30" width="40" /></a>
-<a href="https://discord.gg/krd076" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="krd076" height="30" width="40" /></a>
+---
+
+## About Me
+
+I'm 16 and actively working toward a career in cybersecurity. My main focus areas are network analysis, bug hunting, and OSINT. I'm currently learning JavaScript,C++,Python and SQL.
+## Contact
+
+**Email:** gevara2477@gmail.com
+
+## Connect
+
+- [GitHub](https://github.com/krd076)
+
+## Skills & Tools
+
+- **Languages:** Python, JavaScript
+- **Systems:** Linux
+- **Databases:** MySQL
+- **Design:** Adobe Photoshop, Adobe Illustrator
+- **Security:** Networking, OWASP Top 10, OSINT, Vulnerability Identification
+
+## GitHub Activity
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=krd076&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/illustrator" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=illustrator" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a></p>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=krd076&show_icons=true&locale=en" alt="GitHub Stats" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=krd076&show_icons=true&locale=en&layout=compact" alt="krd076" /></p>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krd076&layout=compact" alt="Top Languages" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=krd076&show_icons=true&locale=en" alt="krd076" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=krd076&" alt="krd076" /></p>
-
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krd076" alt="GitHub Streak" />
+</p>
