@@ -1,6 +1,6 @@
-# Hi 👋, I'm Krd
+# Hi 👋, I'm Gevara 
 
-### Put ten bullets in your gun -- nine for the traitors and one for the enemy
+### 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=krd076&label=Profile views&color=0e75b6&style=flat" alt="krd076" /> </p>
 
