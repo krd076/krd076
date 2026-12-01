@@ -11,7 +11,7 @@
 <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; border: 1px solid #334155; padding: 28px; margin-bottom: 16px;">
   <h3 style="color: #93c5fd; margin-top: 0; margin-bottom: 14px; font-size: 18px; font-weight: 600;">About Me</h3>
   <p style="color: #e2e8f0; line-height: 1.7; margin: 0;">
-    I'm 16 and actively working toward a career in cybersecurity. My main focus areas are network analysis, bug hunting, and OSINT. I'm currently learning JavaScript, C++, Python and SQL.
+    actively working toward a career in cybersecurity. My main focus areas are network analysis, bug hunting, and OSINT. I'm currently learning JavaScript, C++, Python and SQL
   </p>
 </div>
 
