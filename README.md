@@ -27,12 +27,8 @@
         <a href="mailto:gevara2477@gmail.com" style="color: #bfdbfe; text-decoration: none;">gevara2477@gmail.com</a>
       </p>
     </td>
-    <td style="width: 50%; background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 24px; vertical-align: top;">
-      <h4 style="color: #60a5fa; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 10px 0;">GitHub</h4>
-      <p style="color: #e2e8f0; font-size: 14px; margin: 0;">
-        <a href="https://github.com/krd076" style="color: #bfdbfe; text-decoration: none;">github.com/krd076</a>
-      </p>
-    </td>
+    
+  
   </tr>
 </table>
 
