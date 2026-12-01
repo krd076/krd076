@@ -8,67 +8,58 @@
 
 ---
 
-<div style="background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; padding: 24px; margin-bottom: 16px;">
-  <h3 style="color: #58a6ff; margin-top: 0; margin-bottom: 12px;">About Me</h3>
-  <p style="color: #c9d1d9; line-height: 1.6;">
+<div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; border: 1px solid #334155; padding: 28px; margin-bottom: 16px;">
+  <h3 style="color: #93c5fd; margin-top: 0; margin-bottom: 14px; font-size: 18px; font-weight: 600;">About Me</h3>
+  <p style="color: #e2e8f0; line-height: 1.7; margin: 0;">
     I'm 16 and actively working toward a career in cybersecurity. My main focus areas are network analysis, bug hunting, and OSINT. I'm currently learning JavaScript, C++, Python and SQL.
   </p>
 </div>
 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px;">
-  <div style="background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; padding: 20px;">
-    <h3 style="color: #58a6ff; margin-top: 0; margin-bottom: 12px;">Contact</h3>
-    <p style="color: #c9d1d9; margin: 0;">
+  <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; border: 1px solid #334155; padding: 24px;">
+    <h3 style="color: #93c5fd; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-weight: 600;">Contact</h3>
+    <p style="color: #e2e8f0; margin: 0; font-size: 15px;">
       <strong>Email:</strong><br>
-      <a href="mailto:gevara2477@gmail.com" style="color: #8b949e; text-decoration: none;">gevara2477@gmail.com</a>
+      <a href="mailto:gevara2477@gmail.com" style="color: #bfdbfe; text-decoration: none;">gevara2477@gmail.com</a>
     </p>
   </div>
-  <div style="background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; padding: 20px;">
-    <h3 style="color: #58a6ff; margin-top: 0; margin-bottom: 12px;">Connect</h3>
+  <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; border: 1px solid #334155; padding: 24px;">
+    <h3 style="color: #93c5fd; margin-top: 0; margin-bottom: 12px; font-size: 16px; font-weight: 600;">Connect</h3>
     <p style="margin: 0;">
-      <a href="https://github.com/krd076" style="color: #c9d1d9; text-decoration: none; font-weight: 500;">GitHub →</a>
+      <a href="https://github.com/krd076" style="color: #bfdbfe; text-decoration: none; font-weight: 500; font-size: 15px;">GitHub</a>
     </p>
   </div>
 </div>
 
-<div style="background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; padding: 24px; margin-bottom: 16px;">
-  <h3 style="color: #58a6ff; margin-top: 0; margin-bottom: 20px;">Skills & Tools</h3>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 16px;">
+<div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; border: 1px solid #334155; padding: 28px; margin-bottom: 16px;">
+  <h3 style="color: #93c5fd; margin-top: 0; margin-bottom: 24px; font-size: 18px; font-weight: 600;">Skills & Tools</h3>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 20px;">
     <div>
-      <h4 style="color: #8b949e; margin: 0 0 8px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px;">Languages</h4>
-      <p style="color: #c9d1d9; margin: 0;">Python, JavaScript, C++, SQL</p>
+      <h4 style="color: #60a5fa; margin: 0 0 10px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.6px;">Languages</h4>
+      <p style="color: #e2e8f0; margin: 0; font-size: 15px;">Python, JavaScript, C++, SQL</p>
     </div>
     <div>
-      <h4 style="color: #8b949e; margin: 0 0 8px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px;">Systems</h4>
-      <p style="color: #c9d1d9; margin: 0;">Linux</p>
+      <h4 style="color: #60a5fa; margin: 0 0 10px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.6px;">Systems</h4>
+      <p style="color: #e2e8f0; margin: 0; font-size: 15px;">Linux</p>
     </div>
     <div>
-      <h4 style="color: #8b949e; margin: 0 0 8px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px;">Databases</h4>
-      <p style="color: #c9d1d9; margin: 0;">MySQL</p>
+      <h4 style="color: #60a5fa; margin: 0 0 10px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.6px;">Databases</h4>
+      <p style="color: #e2e8f0; margin: 0; font-size: 15px;">MySQL</p>
     </div>
     <div>
-      <h4 style="color: #8b949e; margin: 0 0 8px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px;">Design</h4>
-      <p style="color: #c9d1d9; margin: 0;">Photoshop, Illustrator</p>
+      <h4 style="color: #60a5fa; margin: 0 0 10px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.6px;">Design</h4>
+      <p style="color: #e2e8f0; margin: 0; font-size: 15px;">Photoshop, Illustrator</p>
     </div>
     <div style="grid-column: span 2;">
-      <h4 style="color: #8b949e; margin: 0 0 8px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px;">Security</h4>
-      <p style="color: #c9d1d9; margin: 0;">Networking, OWASP Top 10, OSINT, Vulnerability Identification</p>
+      <h4 style="color: #60a5fa; margin: 0 0 10px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.6px;">Security</h4>
+      <p style="color: #e2e8f0; margin: 0; font-size: 15px;">Networking, OWASP Top 10, OSINT, Vulnerability Identification</p>
     </div>
   </div>
 </div>
 
-<div style="background-color: #0d1117; border-radius: 8px; border: 1px solid #30363d; padding: 24px;">
-  <h3 style="color: #58a6ff; margin-top: 0; margin-bottom: 20px;">GitHub Activity</h3>
-  <p style="margin-bottom: 16px;">
-    <img src="https://komarev.com/ghpvc/?username=krd076&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  </p>
-  <p style="margin-bottom: 16px;">
-    <img src="https://github-readme-stats.vercel.app/api?username=krd076&show_icons=true&locale=en&theme=github_dark" alt="GitHub Stats" />
-  </p>
-  <p style="margin-bottom: 16px;">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krd076&layout=compact&theme=github_dark" alt="Top Languages" />
-  </p>
-  <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=krd076&theme=github_dark" alt="GitHub Streak" />
+<div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 12px; border: 1px solid #334155; padding: 28px;">
+  <h3 style="color: #93c5fd; margin-top: 0; margin-bottom: 20px; font-size: 18px; font-weight: 600;">Contribution Streak</h3>
+  <p style="margin: 0;">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=krd076&theme=blue-green&background=0f172a&ring=3b82f6&fire=60a5fa&currStreakLabel=93c5fd&border=334155" alt="GitHub Streak" />
   </p>
 </div>
