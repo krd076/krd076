@@ -17,7 +17,7 @@
   </p>
 </div>
 
-### Contact & Connect
+### Contact 
 
 <table style="width: 100%; border-spacing: 16px; margin: 16px 0;">
   <tr>
