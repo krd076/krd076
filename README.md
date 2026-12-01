@@ -12,7 +12,7 @@
 
 <div style="background: #1e293b; border-left: 4px solid #3b82f6; padding: 18px 24px; border-radius: 6px; margin: 12px 0;">
   <p style="color: #e2e8f0; font-size: 15px; line-height: 1.8; margin: 0;">
-    I am actively working toward a career in cybersecurity. My main focus areas are network analysis, vulnerability assessment, and open-source intelligence. I enjoy understanding how systems operate, identifying potential weaknesses, and finding ways to improve security posture.<br><br>
+    I am actively working toward a career in cybersecurity. My main focus areas are network analysis, vulnerability assessment, and open-source intelligence. I enjoy understanding how systems operate.<br><br>
     Currently learning  Python, JavaScript, C++, and SQL 
   </p>
 </div>
