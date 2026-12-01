@@ -1,11 +1,6 @@
 # Hi 👋, I'm Gevara 
 
 ### 
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=krd076&label=Profile views&color=0e75b6&style=flat" alt="krd076" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=krd076" alt="krd076" /></a> </p>
-
 - 📫 How to reach me **gevara2477@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
