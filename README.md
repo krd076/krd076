@@ -15,9 +15,13 @@
    I’m a 16-year-old student passionate about cybersecurity, ethical hacking, and understanding how hardware and software work under the hood.
 
 Over the past two years, I’ve been building my technical foundation through hands-on labs, Capture the Flag (CTF) challenges, hardware projects, and self-study. My focus areas include:
+
 • Cybersecurity & Networking: Exploring web application security, networking protocols, traffic analysis, and OSINT gathering.
+
 • Electronics & Hardware: Learning the fundamentals of circuit building, hardware interfacing, and embedded systems.
+
 • Programming & Databases: Reading and writing scripts in Python, working with JavaScript and SQL database structures, and learning the fundamentals of C++.
+
   </p>
 </div>
 
