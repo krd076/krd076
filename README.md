@@ -12,8 +12,12 @@
 
 <div style="background: #1e293b; border-left: 4px solid #3b82f6; padding: 18px 24px; border-radius: 6px; margin: 12px 0;">
   <p style="color: #e2e8f0; font-size: 15px; line-height: 1.8; margin: 0;">
-    I am actively working toward a career in cybersecurity. My main focus areas are network analysis, vulnerability assessment, and open-source intelligence. I enjoy understanding how systems operate.<br><br>
-    Currently learning  Python, JavaScript, C++, and SQL 
+   I’m a 16-year-old student passionate about cybersecurity, ethical hacking, and understanding how hardware and software work under the hood.
+
+Over the past two years, I’ve been building my technical foundation through hands-on labs, Capture the Flag (CTF) challenges, hardware projects, and self-study. My focus areas include:
+• Cybersecurity & Networking: Exploring web application security, networking protocols, traffic analysis, and OSINT gathering.
+• Electronics & Hardware: Learning the fundamentals of circuit building, hardware interfacing, and embedded systems.
+• Programming & Databases: Reading and writing scripts in Python, working with JavaScript and SQL database structures, and learning the fundamentals of C++.
   </p>
 </div>
 
