@@ -58,26 +58,6 @@
   </a>
 </p>
 
-### GitHub Stats
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=krd076&label=Profile%20views&color=0e75b6&style=flat" alt="krd076" />
-</p>
-
-
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krd076&layout=compact&theme=tokyonight" alt="krd076" />
-</p>
-
-<p>&nbsp;
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=krd076&show_icons=true&theme=tokyonight" alt="krd076" />
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=krd076&theme=tokyonight" alt="krd076" />
-</p>
-
----
 
 <p align="center" style="color: #64748b; font-size: 13px; margin-top: 30px; padding-top: 20px; border-top: 1px solid #334155;">
   Thank you for visiting. Feel free to reach out — I am always open to connecting and learning together.
