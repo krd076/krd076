@@ -12,7 +12,7 @@
 
 <div style="background: #1e293b; border-left: 4px solid #3b82f6; padding: 18px 24px; border-radius: 6px; margin: 12px 0;">
   <p style="color: #e2e8f0; font-size: 15px; line-height: 1.8; margin: 0;">
-   16yo student with 2 years of experience in cybersecurity, OSINT, Linux, and networking. Working knowledge of Python, JS, and SQL, plus beginner C++ and electronics.
+   16yo student with 3 years of experience in cybersecurity, OSINT, Linux, and networking. Working knowledge of Python, JS, and SQL, plus beginner C++ and electronics.
 
   </p>
 </div>
